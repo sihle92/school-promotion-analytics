@@ -41,6 +41,13 @@ The project demonstrates how Python and data visualisation can transform educati
 - Grade 11 recorded the highest promotion proportion.
 - Learner outcomes differed across grades, highlighting areas for further investigation.
 
+## Visual Insights
+
+### Overall Learner Outcomes
+
+![Overall Learner Outcomes](overall%20outcomes.png)
+
+
 ## Recommendations
 
 - Strengthen academic support in grades with higher repetition.

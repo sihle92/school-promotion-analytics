@@ -47,6 +47,10 @@ The project demonstrates how Python and data visualisation can transform educati
 
 ![Overall Learner Outcomes](overall%20outcomes.png)
 
+### Grade-Level Outcome Comparison
+
+![Grade-Level Outcome Comparison](learner%20outcome%20distribution.png)
+
 
 ## Recommendations
 
